@@ -15,7 +15,7 @@
   <details>
     <summary>🎬 Анимация работы дашборда</summary>
     <div class="img-wrapper">
-      <img src="screenshots/dashboard-screenshot.jpg" alt="Анимация взаимодействия с дашбордом Power BI" loading="lazy">
+      <img src="screenshots/dashboard-demo.gif" alt="Анимация взаимодействия с дашбордом Power BI" loading="lazy">
       <p class="caption">Демонстрация интерактивных фильтров и графиков</p>
     </div>
   </details>
