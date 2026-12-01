@@ -2,32 +2,26 @@
 
 Интерактивный отчет для контроля выручки, маржинальности, клиентской базы и выявления убыточных сделок по менеджерам и товарным категориям.
 
-<!-- Блок 1: статичный скриншот -->
-  <details>
-    <summary>📊 Скриншот дашборда</summary>
-    <div class="img-wrapper">
-      <img src="screenshots/dashboard-screenshot.jpg" alt="Статичный скриншот дашборда Power BI" loading="lazy">
-      <p class="caption">Общий вид дашборда</p>
-    </div>
-  </details>
+<!-- Блок 1: анимированный GIF (открыт по умолчанию для быстрого просмотра) -->
+<details open>
+  <summary>🎬 Анимация работы дашборда</summary>
+  <img src="screenshots/dashboard-demo.gif" alt="Анимация взаимодействия с дашбордом Power BI" width="100%">
+  <p><em>Демонстрация интерактивных фильтров и переключения KPI</em></p>
+</details>
 
-  <!-- Блок 2: анимированный GIF -->
-  <details>
-    <summary>🎬 Анимация работы дашборда</summary>
-    <div class="img-wrapper">
-      <img src="screenshots/dashboard-demo.gif" alt="Анимация взаимодействия с дашбордом Power BI" loading="lazy">
-      <p class="caption">Демонстрация интерактивных фильтров и графиков</p>
-    </div>
-  </details>
+<!-- Блок 2: статичный скриншот -->
+<details>
+  <summary>📊 Скриншот дашборда</summary>
+  <img src="screenshots/dashboard-screenshot.jpg" alt="Статичный скриншот дашборда Power BI" width="100%">
+  <p><em>Общий вид главного экрана «Выручка»</em></p>
+</details>
 
-  <!-- Блок 3: Представление модели -->
-  <details>
-    <summary>🔗 Модель данных (схема «звезда»)</summary>
-    <div class="img-wrapper">
-      <img src="screenshots/dashboard-Model-View.jpg" alt="Модель данных дашборда Power BI" loading="lazy">
-      <p class="caption">Связи между таблицей фактов «Продажи» и справочниками (СПР_Менеджеры, СПР_продукты, Календарь и др.)</p>
-    </div>
-  </details>
+<!-- Блок 3: Представление модели -->
+<details>
+  <summary>🔗 Модель данных (схема «звезда»)</summary>
+  <img src="screenshots/dashboard-Model-View.jpg" alt="Модель данных дашборда Power BI" width="100%">
+  <p><em>Связи между таблицей фактов «Продажи» и справочниками (СПР_Менеджеры, СПР_продукты, Календарь и др.)</em></p>
+</details>
    
 ## Решаемые бизнес-задачи
 * **Оперативный контроль показателей:** отслеживание шести ключевых метрик (Выручка, Прибыль, АКБ, Средний чек, Рентабельность, Затраты на логистику) за выбранный период.
